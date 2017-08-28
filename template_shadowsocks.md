@@ -9,7 +9,7 @@ Windows/Mac/手机/平板用户，以下2种方式任选一种：  (Linux用户�
 [Android/安卓](/sw/ss-android.apk) | 
 [IOS/iPhone/iPad](https://itunes.apple.com/us/app/wingy-http-s-socks5-proxy-utility/id1178584911?mt=8)  
 
-注意：  翻墙时需`启用系统代理`(或安装[浏览器插件](https://www.google.com/search?q=switchyomega))，如果退出软件，必须把勾去掉，否则不能正常上网！
+注意：  Windows/Mac上使用时需`启用系统代理`(或安装[浏览器插件](https://www.google.com/search?q=switchyomega))，如果退出软件，必须把勾去掉，否则不能正常上网！
 
 其它说明：  
 - IOS/iPhone/iPad必须设置`地区`为非大陆后新注册iCloud账号下载（需要非大陆手机号）。  
